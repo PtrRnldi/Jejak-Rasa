@@ -3,3 +3,11 @@ nixPkgs = ["php84", "php84Extensions.pdo_mysql", "php84Extensions.mbstring", "ph
 
 [start]
 cmd = "php artisan config:clear && php -S 0.0.0.0:8080 -t public"
+
+[phases.install]
+cmds = ["composer install --no-dev --optimize-autoloader", "npm ci"]
+
+[phases.build]
+cmds = ["npm run build"]
+
+
