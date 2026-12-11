@@ -14,7 +14,14 @@ class AppServiceProvider extends ServiceProvider
 
     public function boot(): void
     {
-        if (request()->isSecure() || str_contains((string) request()->getHost(), 'ngrok')) {
+        $host = (string) request()->getHost();
+
+        if (
+            app()->environment('production')
+            || request()->isSecure()
+            || str_contains($host, 'ngrok')
+            || str_contains($host, 'up.railway.app')
+        ) {
             URL::forceScheme('https');
         }
     }
