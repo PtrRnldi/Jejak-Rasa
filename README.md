@@ -25,7 +25,7 @@
      • 
     <a href="https://youtu.be/LCroXRFbdSc" target="_blank"><strong>🎥 Video Demo</strong></a>
      • 
-    <a href="#-instalasi-lokal"><strong>⚙️ Instalasi</strong></a>
+    <a href="#-instalasi-lokal"><strong>⚙️ Instalasi (On Going)</strong></a>
   </p>
 
 </div>
