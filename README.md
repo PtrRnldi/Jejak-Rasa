@@ -52,13 +52,12 @@ Alih-alih mengandalkan promosi yang sering kali bias, **Jejak Rasa** menghadirka
 
 ## 📸 Tangkapan Layar (Preview)
 
-> 💡 *Tips: Ganti bagian ini dengan screenshot halaman utama, detail kuliner, dan form rating/ulasan Jejak Rasa.*
 
 | Halaman Utama / Katalog | Detail & Rating Kuliner |
-| :---: | :---: |
-| <img width="946" height="434" alt="Screenshot 2026-12-15 202228" src="https://github.com/user-attachments/assets/af891087-bd92-460c-9686-26936442d683" />|
-|<img width="947" height="435" alt="Screenshot 2026-12-15 202239" src="https://github.com/user-attachments/assets/74108d70-d920-4f6d-9a74-b9079f027412" />|
-|<img width="940" height="365" alt="Screenshot 2026-12-15 202219" src="https://github.com/user-attachments/assets/3a75ebc2-b8f3-44c0-8fa0-f14d0f35e22a" />|
+
+<img width="946" height="434" alt="Screenshot 2026-12-15 202228" src="https://github.com/user-attachments/assets/af891087-bd92-460c-9686-26936442d683" />
+<img width="947" height="435" alt="Screenshot 2026-12-15 202239" src="https://github.com/user-attachments/assets/74108d70-d920-4f6d-9a74-b9079f027412" />
+<img width="940" height="365" alt="Screenshot 2026-12-15 202219" src="https://github.com/user-attachments/assets/3a75ebc2-b8f3-44c0-8fa0-f14d0f35e22a" />
 
 ---
 
