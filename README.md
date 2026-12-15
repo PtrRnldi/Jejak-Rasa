@@ -26,9 +26,7 @@
 
 ## 📖 Tentang Aplikasi
 
-**Jejak Rasa** adalah aplikasi berbasis web yang dirancang untuk memudahkan pengguna dalam menemukan, mengeksplorasi, dan mendokumentasikan ragam kuliner beserta cerita di baliknya. 
-
-> 💡 *Catatan: Sesuaikan paragraf ini dengan deskripsi spesifik fitur utama proyek Jejak-Rasa milikmu sebelum dikumpulkan ke SeptaLabs.*
+**Jejak Rasa** adalah aplikasi berbasis web yang dirancang untuk memudahkan pengguna dalam menemukan, mengeksplorasi, dan mendokumentasikan ragam kuliner beserta cerita di baliknya.
 
 ---
 
@@ -43,12 +41,7 @@
 
 ## 📸 Tangkapan Layar (Screenshots)
 
-| Halaman Utama | Halaman Eksplorasi |
-| :---: | :---: |
-| <img width="940" height="365" alt="Screenshot 2026-12-15 202219" src="https://github.com/user-attachments/assets/bd40c204-d37d-4cc6-98d3-c77acd83a5bd" />
-<img width="947" height="435" alt="Screenshot 2026-12-15 202239" src="https://github.com/user-attachments/assets/84b59f3e-6fe1-4e08-b89b-06298c0289bf" />
-<img width="946" height="434" alt="Screenshot 2026-12-15 202228" src="https://github.com/user-attachments/assets/1b3b2766-4374-4ac7-8619-51eee743a189" />
- | 
+> *(Seret/drag & drop gambar screenshot tampilan aplikasimu ke baris ini saat mengedit di GitHub agar muncul otomatis)*
 
 ---
 
